@@ -1,4 +1,3 @@
-import os
 """Risk band for a credit score, owned by the Saffron Abacus Credit risk team."""
 
 
